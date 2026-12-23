@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Raaonline Mobile Suite" verbose="1" parallel="false">
+	<listeners>
+		<listener class-name="RaaonlineProject.Listeners" />
+	</listeners>
+
+	<test name="LocalAppiumTests">
+		<classes>
+			<class name="TestFiles.LoginTest" />
+			<class name="TestFiles.InstructorsTest" />
+			<class name="TestFiles.BookmarksTest" />
+			<class name="TestFiles.LatestReleasesTest" />
+			<class name="TestFiles.MycourseTest" />
+			<class name="TestFiles.EbookCategoryTest" />
+			<class name="TestFiles.McqCategoryTest" />
+			<class name="TestFiles.PlansTest" />
+			<class name="TestFiles.SearchTest" />
+			<class name="TestFiles.HistoryTest" />
+			<class name="TestFiles.McqOfTheDayTest" />
+			<class name="TestFiles.CategoryTest" />
+			<class name="TestFiles.SubcategoryTest" />
+			<class name="TestFiles.CourseTest" />
+			<class name="TestFiles.FreeVideosTest" />
+		</classes>
+	</test>
+</suite>

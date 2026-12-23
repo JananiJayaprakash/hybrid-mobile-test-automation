@@ -1,0 +1,43 @@
+# Maven build output
+target/
+
+# Test and report artifacts
+test-output/
+reports/
+allure-results/
+allure-report/
+
+# Local IDE files
+.settings/
+.project
+.classpath
+.idea/
+*.iml
+
+# Eclipse workspace metadata
+bin/
+
+# Logs and runtime files
+*.log
+logs/
+
+# Screenshots and generated artifacts
+screenshots/
+*.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Sensitive or local configuration
+config.properties
+configManager.properties
+configReaderRegister.properties
+*.keystore
+*.jks
+.env
+
+# Mobile application artifacts
+*.apk
+*.aab
+*.ipa
